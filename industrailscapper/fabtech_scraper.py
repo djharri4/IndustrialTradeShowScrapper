@@ -1,3 +1,9 @@
+#Devonte Harris
+#October 2025
+#Trade Show Scraper for FabTech 2025 
+#Uses Playwright and BeautifulSoup to scrape exhibitor data from FabTech 2025 exhibitor directory.
+#use responsibly and in accordance with website's terms of service.
+
 import csv
 import re
 import time
@@ -10,6 +16,8 @@ from bs4 import BeautifulSoup
 from tenacity import retry, stop_after_attempt, wait_exponential, retry_if_exception_type
 from playwright.sync_api import sync_playwright, TimeoutError as PWTimeoutError
 
+#FabTech 2025 exhibitor scraper - Can be edited and used for othe trade Shows
+# exbitor directory URL 
 
 BASE_DIR_URL = "https://fabtech2025.smallworldlabs.com/exhibitors"
 PROFILE_ANCHOR_SELECTOR = "a[href*='/exhibitors/'], a[href*='/co/'], a[href*='exhibitor']"
@@ -465,3 +473,7 @@ if __name__ == "__main__":
     # Pass a small limit() during development to test (e.g., 25).
     # Set to None for full crawl.
     main(limit=None)
+
+#USE RESPONSIBLY!!!!!!!!
+#Please review the terms of service of the website before using this scraper!!
+#Every website has different rules regarding web scraping.
